@@ -1,0 +1,254 @@
+{
+  "brand": "iQOO",
+  "model": "iQOO 15 Ultra",
+  "searchTarget": "竞品手机游戏体验优化新特性",
+  "releaseDate": "2026年2月4日发布",
+  "listingDate": "2026年2月中旬",
+  "searchTimeRange": "上市前2周之后至2026年5月",
+  "sources": [
+    {
+      "name": "vivo官网",
+      "url": "https://www.vivo.com.cn/vivo/iqoo15ultra/",
+      "type": "官方",
+      "dataTime": "2026-02"
+    },
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/0/936/462.htm",
+      "type": "科技媒体",
+      "dataTime": "2026-02"
+    },
+    {
+      "name": "什么值得买",
+      "url": "https://post.smzdm.com/p/apw03z77/",
+      "type": "科技评测",
+      "dataTime": "2026-02-05"
+    },
+    {
+      "name": "爱搞机",
+      "url": "https://www.igao7.com/news/202602/lrgpHS33RT5HNd4L.html",
+      "type": "科技评测",
+      "dataTime": "2026-02"
+    }
+  ],
+  "hardware": {
+    "processor": {
+      "name": "第五代骁龙8至尊版",
+      "process": "3nm工艺",
+      "cpu": "2+6核心设计，超级内核4.6GHz，性能内核3.62GHz",
+      "improvement": "相较前代单核提升20%，多核提升17%"
+    },
+    "memory": {
+      "ram": "LPDDR5X Ultra Pro 10667Mbps",
+      "ramMax": "至高24GB",
+      "rom": "UFS 4.1",
+      "romMax": "至高1TB"
+    },
+    "display": {
+      "size": "6.85英寸",
+      "type": "三星2K LEAD OLED，无偏光片方案",
+      "material": "三星M14基材，8T LTPO",
+      "resolution": "3168x1440",
+      "ppi": "508ppi",
+      "refreshRate": "144Hz LTPO自适应",
+      "brightness": {
+        "manual": "1000nit全白",
+        "peak": "8000nit局部峰值"
+      },
+      "touch": {
+        "multiTouch": "480Hz多指触控采样率",
+        "instant": "瞬时4000Hz"
+      }
+    },
+    "battery": {
+      "capacity": "7400mAh",
+      "energy": "27.68Wh",
+      "technology": "第四代硅碳负极+第二代半固态电池",
+      "charging": {
+        "wired": "100W超快闪充",
+        "wireless": "40W无线闪充",
+        "pps": "兼容55W PPS",
+        "ufcs": "兼容44W UFCS"
+      }
+    },
+    "dimensions": {
+      "weight": "227g",
+      "thickness": "8.70mm",
+      "width": "76.8mm"
+    },
+    "colors": ["2077（黑橙）", "2049（银蓝）"]
+  },
+  "gameOptimization": {
+    "gamingChip": {
+      "name": "自研电竞芯片Q3",
+      "features": [
+        "全场景光追",
+        "超分",
+        "超帧",
+        "2K+144Hz并发"
+      ]
+    },
+    "performanceBoost": {
+      "antutu": "4518403分（vivo实验室），实测445万分",
+      "geekbench6": "单核3583-3600+，多核11000-11424",
+      "gpu": "158万分"
+    },
+    "frameRates": {
+      "原神": "极高画质60帧，平均60.1帧",
+      "崩坏星穹铁道": "非常高画质60帧，黄金时刻平均59.8帧",
+      "三角洲行动": "原生极致画质144帧，平均143.5帧",
+      "王者荣耀": "原生144帧+极致画质+地图旗舰级画质"
+    }
+  },
+  "thermal": {
+    "system": "冰穹风冷散热系统",
+    "components": [
+      "8000mm²冰穹VC均热板",
+      "冰穹主动散热风扇（17x17x4mm）",
+      "双层超高导热石墨",
+      "纳米级氧化石墨烯颗粒"
+    ],
+    "fanControl": {
+      "maxSpeed": "18220转/分钟",
+      "modes": ["低噪音", "智能", "疾速"],
+      "autoTrigger": "游戏场景温度超36.5℃自动启停"
+    },
+    "temperature": {
+      "原神60分钟": "44.9℃（边充边玩）",
+      "崩坏星穹铁道30分钟": "40.9℃",
+      "重载FPS游戏1小时": "均控制在39℃以内",
+      "王者荣耀144帧60分钟直播": "41.5℃"
+    },
+    "waterproof": {
+      "fan": "IPX8&IPX9",
+      "body": "IP68&IP69"
+    }
+  },
+  "network": {
+    "system": "寰宇电竞网络系统2.0",
+    "antennas": "29根天线（蓝厂最多）",
+    "wifi": {
+      "chip": "WiFi电竞信号芯片",
+      "feature": "Wi-Fi智选三天线（5G频段三根天线）"
+    },
+    "5gBands": "30个频段，含N79、N28B",
+    "subwayCoverage": "覆盖全国89%地铁线路"
+  },
+  "touchControl": {
+    "responseTime": {
+      "click": "27.1ms（三角洲行动）",
+      "slide": "29.5ms"
+    },
+    "shoulderKeys": {
+      "type": "600Hz压感肩键",
+      "chip": "2块独立芯片分别控制",
+      "games": ["和平精英", "暗区突围", "永劫无间", "无畏契约"]
+    },
+    "gyroscope": {
+      "sampling": "500Hz高精度陀螺仪",
+      "calibration": "行业唯一三轴校准"
+    },
+    "algorithms": {
+      "name": "同轴触控算法",
+      "effect": "带壳场景下降低90%触控抖动"
+    }
+  },
+  "audioVisual": {
+    "speakers": {
+      "type": "战鼓大师对称式双1115同轴双单元",
+      "features": ["N'Bass填充", "杜比全景声", "大师模式"],
+      "lowFreq": "低频提升5dB",
+      "highFreq": "高频延展5000Hz"
+    },
+    "haptics": {
+      "motor": "战锤MAX双轴马达091640",
+      "size": "576mm²",
+      "type": "安卓唯一双轴马达（X轴+Z轴双向振动）",
+      "games": ["和平精英", "原神", "崩坏星穹铁道"]
+    },
+    "microphone": {
+      "feature": "AI声纹突显",
+      "effect": "过滤游戏语音噪声，听声辨位"
+    }
+  },
+  "gameFeatures": {
+    "monsterMode": {
+      "engine": "Monster超核引擎",
+      "function": "精准预测游戏每一帧所需算力，提前分配CPU/GPU资源"
+    },
+    "gameBox": {
+      "name": "游戏魔盒",
+      "features": [
+        "精彩时刻智能高光录制",
+        "AI高光录制（精彩操作、晋升段位、淘汰对手）",
+        "超分截屏",
+        "游戏对局复盘",
+        "游戏生涯全记录"
+      ]
+    },
+    "livestream": {
+      "name": "游戏直播大师",
+      "quality": "2K/60帧/30Mbps",
+      "fps": "七大头部手游144帧直播稳帧",
+      "platforms": ["抖音一键投屏"],
+      "note": "无需额外安装软件，单设备专业开播"
+    },
+    "directCharge": {
+      "name": "全局直驱供电2.0",
+      "effect": "边充边玩减缓机身升温"
+    }
+  },
+  "gameCooperation": {
+    "supportedGames": [
+      {
+        "name": "王者荣耀",
+        "features": ["原生144帧", "极致画质", "地图旗舰级画质", "次元透卡", "对局复盘"]
+      },
+      {
+        "name": "和平精英",
+        "features": ["144帧", "流畅画质", "肩键预设", "听声辨位优化"]
+      },
+      {
+        "name": "三角洲行动",
+        "features": ["原生极致画质144帧", "肩键预设"]
+      },
+      {
+        "name": "暗区突围",
+        "features": ["原生光追+144帧+极致画质", "肩键预设"]
+      },
+      {
+        "name": "无畏契约",
+        "features": ["原生光追+144帧+极致画质", "肩键预设"]
+      },
+      {
+        "name": "原神",
+        "features": ["超分+超帧+全场景光追并发", "60.1帧稳定"]
+      },
+      {
+        "name": "崩坏星穹铁道",
+        "features": ["黄金时刻60帧稳定", "59.8帧"]
+      },
+      {
+        "name": "永劫无间",
+        "features": ["肩键预设"]
+      }
+    ],
+    "lightingEffects": {
+      "games": ["金铲铲", "王者荣耀"],
+      "effects": "Monster Halo呼吸灯N种适配光效"
+    }
+  },
+  "summary": {
+    "positioning": "行业唯一性能Ultra定位的电竞游戏新标杆",
+    "target": "极致玩家、游戏主播、重度游戏用户",
+    "highlights": [
+      "安卓阵营唯一支持全自研游戏光线追踪的芯片",
+      "行业最低触控时延",
+      "行业唯一三轴校准500Hz陀螺仪",
+      "首款性能Ultra旗舰手机"
+    ],
+    "price": {
+      "starting": "5499元起"
+    }
+  }
+}

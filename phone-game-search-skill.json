@@ -1,0 +1,136 @@
+{
+  "name": "phone-game-search",
+  "description": "根据指定手机品牌，搜索其游戏体验优化新特性信息（上市时间、硬件配置、游戏性能、续航散热、网络触控、视听触震动、游戏魔盒、游戏合作、游戏直播等），并整理为结构化JSON格式输出。",
+  "trigger": ["手机游戏搜索", "搜索游戏优化", "手机游戏信息", "竞品游戏特性", "游戏手机对比"],
+  "args": [
+    {
+      "name": "brand",
+      "type": "string",
+      "required": true,
+      "description": "手机品牌名称（中文），如：iQOO、小米、华为、OPPO、vivo、一加、荣耀、红魔等"
+    },
+    {
+      "name": "model",
+      "type": "string",
+      "required": false,
+      "description": "具体型号，如：15 Ultra、K80 Pro、Pura 70等。不填则搜索该品牌最新旗舰机型"
+    }
+  ],
+  "output": {
+    "format": "JSON",
+    "schema": {
+      "brand": "string - 手机品牌",
+      "model": "string - 具体型号",
+      "releaseDate": "string - 发布日期",
+      "listingDate": "string - 上市日期",
+      "searchTimeRange": "string - 搜索时间范围",
+      "sources": [
+        {
+          "name": "string - 来源名称",
+          "url": "string - 完整URL",
+          "type": "string - 来源类型（官方/科技媒体/社区/社交平台）",
+          "dataTime": "string - 数据发布时间"
+        }
+      ],
+      "hardware": {
+        "processor": {
+          "name": "string - 处理器名称",
+          "process": "string - 制程工艺",
+          "cpu": "string - CPU配置",
+          "improvement": "string - 性能提升描述"
+        },
+        "memory": {
+          "ram": "string - 内存规格",
+          "ramMax": "string - 最大内存",
+          "rom": "string - 存储规格",
+          "romMax": "string - 最大存储"
+        },
+        "display": {
+          "size": "string - 屏幕尺寸",
+          "type": "string - 屏幕类型",
+          "material": "string - 屏幕材质",
+          "resolution": "string - 分辨率",
+          "refreshRate": "string - 刷新率",
+          "brightness": "object - 亮度参数",
+          "touch": "object - 触控参数"
+        },
+        "battery": {
+          "capacity": "string - 电池容量",
+          "charging": "object - 充电规格"
+        }
+      },
+      "gameOptimization": {
+        "gamingChip": {
+          "name": "string - 电竞芯片名称",
+          "features": "array - 支持的特性列表"
+        },
+        "performanceBoost": {
+          "antutu": "string - 安兔兔跑分",
+          "geekbench6": "string - GeekBench6成绩"
+        },
+        "frameRates": "object - 各游戏帧率数据"
+      },
+      "thermal": {
+        "system": "string - 散热系统名称",
+        "components": "array - 散热组件列表",
+        "temperature": "object - 实测温度数据"
+      },
+      "network": {
+        "system": "string - 网络系统名称",
+        "antennas": "string - 天线数量"
+      },
+      "touchControl": {
+        "responseTime": "object - 触控响应时间",
+        "shoulderKeys": "object - 肩键配置",
+        "gyroscope": "object - 陀螺仪配置"
+      },
+      "audioVisual": {
+        "speakers": "object - 扬声器配置",
+        "haptics": "object - 马达配置"
+      },
+      "gameFeatures": {
+        "monsterMode": "object - 性能模式",
+        "gameBox": "object - 游戏魔盒功能",
+        "livestream": "object - 直播功能"
+      },
+      "gameCooperation": [
+        {
+          "name": "string - 游戏名称",
+          "features": "array - 支持的特性"
+        }
+      ],
+      "summary": {
+        "positioning": "string - 产品定位",
+        "target": "string - 目标用户",
+        "highlights": "array - 核心亮点",
+        "price": "object - 售价信息"
+      }
+    }
+  },
+  "searchPlatforms": [
+    {"name": "Google", "command": "autocli google search", "reason": "综合搜索，获取媒体报道"},
+    {"name": "B站", "command": "autocli bilibili search", "reason": "视频评测内容"},
+    {"name": "微博", "command": "autocli weibo search", "reason": "官方动态和用户反馈"},
+    {"name": "小红书", "command": "autocli xiaohongshu search", "reason": "用户分享和体验（可能需登录）"},
+    {"name": "官网", "command": "autocli read", "reason": "官方产品参数和特性"}
+  ],
+  "searchConstraints": {
+    "language": "仅搜索中文网站",
+    "timeRange": "上市前2周之后至当前",
+    "contentFocus": ["上市时间", "硬件配置", "游戏性能", "续航散热", "网络触控", "视听触震动", "游戏魔盒", "游戏合作", "游戏直播"]
+  },
+  "examples": [
+    {
+      "input": "搜索iQOO 15 Ultra的游戏优化信息",
+      "invoke": "phone-game-search(brand=\"iQOO\", model=\"15 Ultra\")"
+    },
+    {
+      "input": "搜索红魔游戏手机最新信息",
+      "invoke": "phone-game-search(brand=\"红魔\")"
+    },
+    {
+      "input": "小米有什么游戏优化新特性",
+      "invoke": "phone-game-search(brand=\"小米\", model=\"15\")"
+    }
+  ]
+}
