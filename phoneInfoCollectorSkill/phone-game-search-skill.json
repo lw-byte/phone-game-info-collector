@@ -112,6 +112,7 @@
     {"name": "B站", "command": "autocli bilibili search", "reason": "视频评测内容"},
     {"name": "微博", "command": "autocli weibo search", "reason": "官方动态和用户反馈"},
     {"name": "小红书", "command": "autocli xiaohongshu search", "reason": "用户分享和体验（可能需登录）"},
+    {"name": "酷安", "command": "autocli read", "reason": "酷安数码社区，用户真实体验讨论（仅PC端可浏览，需关注机型分区）"},
     {"name": "官网", "command": "autocli read", "reason": "官方产品参数和特性"}
   ],
   "searchConstraints": {
