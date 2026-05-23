@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红魔11S Pro/11S Pro+ 游戏优化特性报告</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #0a0a0f; color: #e0e0e0; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header { text-align: center; padding: 40px 0; border-bottom: 1px solid #333; margin-bottom: 40px; }
+        h1 { font-size: 2.2em; color: #ff4444; margin-bottom: 10px; }
+        .subtitle { color: #888; font-size: 0.95em; }
+        .highlight-section { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 12px; padding: 30px; margin-bottom: 30px; border: 1px solid #333; }
+        .highlight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .highlight-item { background: rgba(255,68,68,0.1); padding: 15px; border-radius: 8px; border-left: 3px solid #ff4444; }
+        .highlight-item strong { color: #ff4444; display: block; margin-bottom: 5px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #333; }
+        th { background: #1a1a2e; color: #ff4444; font-weight: 600; }
+        tr:hover { background: rgba(255,68,68,0.05); }
+        h2 { color: #ff4444; margin: 30px 0 20px 0; padding-bottom: 10px; border-bottom: 1px solid #333; }
+        h3 { color: #ff6b6b; margin: 20px 0 15px 0; }
+        .tag { display: inline-block; background: #ff4444; color: #fff; padding: 3px 10px; border-radius: 20px; font-size: 0.8em; margin-right: 5px; }
+        .card { background: #1a1a2e; border-radius: 12px; padding: 20px; margin-bottom: 20px; border: 1px solid #333; }
+        .price-table td:first-child { font-weight: 600; }
+        .frame-rate { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+        .frame-card { background: #1a1a2e; padding: 15px; border-radius: 8px; border: 1px solid #333; }
+        .frame-card h4 { color: #ff6b6b; margin-bottom: 10px; }
+        .frame-stats { display: flex; flex-wrap: wrap; gap: 10px; }
+        .stat { background: rgba(255,68,68,0.15); padding: 8px 12px; border-radius: 6px; font-size: 0.9em; }
+        .stat span { color: #ff4444; font-weight: 600; }
+        .source-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
+        .source-item { background: #1a1a2e; padding: 10px 15px; border-radius: 6px; font-size: 0.9em; }
+        .source-item a { color: #4dabf7; text-decoration: none; }
+        .source-item a:hover { text-decoration: underline; }
+        footer { text-align: center; padding: 30px 0; margin-top: 40px; border-top: 1px solid #333; color: #666; font-size: 0.9em; }
+        @media (max-width: 768px) { .container { padding: 15px; } h1 { font-size: 1.6em; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>红魔11S Pro / 11S Pro+</h1>
+            <p class="subtitle">游戏优化特性报告 | 数据采集时间：2026-05-23</p>
+        </header>
+
+        <section class="highlight-section">
+            <h2>核心亮点</h2>
+            <div class="highlight-grid">
+                <div class="highlight-item">
+                    <strong>处理器</strong>
+                    全球首发骁龙8至尊版 Gen5 领先版（4.74GHz）
+                </div>
+                <div class="highlight-item">
+                    <strong>自研芯片</strong>
+                    红芯R4电竞芯片
+                </div>
+                <div class="highlight-item">
+                    <strong>散热系统</strong>
+                    行业唯一风水双冷散热（ICE魔冷12重）
+                </div>
+                <div class="highlight-item">
+                    <strong>屏幕</strong>
+                    悟空屏2.0 真全面屏 6.85" 1.5K 144Hz
+                </div>
+                <div class="highlight-item">
+                    <strong>触控</strong>
+                    3000Hz瞬时采样率 + 520Hz肩键
+                </div>
+                <div class="highlight-item">
+                    <strong>跨端能力</strong>
+                    PC模拟器支持Steam账号存档互通
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>一、上市信息</h2>
+            <table>
+                <tr><th>项目</th><th>红魔11S Pro</th><th>红魔11S Pro+</th></tr>
+                <tr><td>发布日期</td><td>2026-05-18</td><td>2026-05-18</td></tr>
+                <tr><td>上市日期</td><td>2026-05-18 18:00</td><td>2026-05-18 18:00</td></tr>
+                <tr><td>起售价</td><td>4999元（国补后）</td><td>6199元起</td></tr>
+            </table>
+            <p><strong>配色版本：</strong>暗夜骑士 / 银翼战神（标准版）、氘锋透明暗夜 / 氘锋透明银翼（透明版）</p>
+        </section>
+
+        <section class="card">
+            <h2>二、硬件配置</h2>
+
+            <h3>2.1 处理器与芯片</h3>
+            <table>
+                <tr><th>组件</th><th>规格</th></tr>
+                <tr><td>处理器</td><td>骁龙8至尊版 Gen5 领先版（3nm制程，最高主频4.74GHz）</td></tr>
+                <tr><td>自研电竞芯片</td><td>红芯R4（触控优化、光效控制、渲染提速、超分超帧）</td></tr>
+                <tr><td>内存</td><td>12GB/16GB LPDDR5X Ultra</td></tr>
+                <tr><td>存储</td><td>256GB/512GB/1TB UFS 4.1</td></tr>
+            </table>
+            <p><em>说明：骁龙8至尊领先版是从普通版中优中选优的高体质版本，在高温环境下性能更稳定，不易降频。</em></p>
+
+            <h3>2.2 屏幕</h3>
+            <table>
+                <tr><th>参数</th><th>规格</th></tr>
+                <tr><td>尺寸</td><td>6.85英寸</td></tr>
+                <tr><td>分辨率</td><td>2688×1216（1.5K）</td></tr>
+                <tr><td>刷新率</td><td>144Hz</td></tr>
+                <tr><td>屏占比</td><td>95.3%</td></tr>
+                <tr><td>黑边</td><td>1.25mm</td></tr>
+                <tr><td>发光材料</td><td>京东方X10（功耗降低10%，寿命提升30%）</td></tr>
+                <tr><td>屏下前摄</td><td>第八代屏下技术，1600万像素</td></tr>
+                <tr><td>触控采样率</td><td>瞬时3000Hz / 多指360Hz</td></tr>
+                <tr><td>触控算法</td><td>MagicTouch 4.0（支持湿手触控）</td></tr>
+            </table>
+
+            <h3>2.3 电池与充电</h3>
+            <table>
+                <tr><th>版本</th><th>电池容量</th><th>有线快充</th><th>无线快充</th></tr>
+                <tr><td>红魔11S Pro</td><td>8000mAh</td><td>80W</td><td>-</td></tr>
+                <tr><td>红魔11S Pro+</td><td>7500mAh</td><td>120W</td><td>80W</td></tr>
+            </table>
+
+            <h3>2.4 散热系统</h3>
+            <p><strong>ICE魔冷12重散热系统</strong></p>
+            <table>
+                <tr><th>组件</th><th>规格</th></tr>
+                <tr><td>主动散热风扇</td><td>驭风4.0，24000r/min，43片超薄飓风扇</td></tr>
+                <tr><td>风道</td><td>贯穿式立体风道设计</td></tr>
+                <tr><td>水冷</td><td>脉动水冷引擎（弯流液体流道，AI服务器级氟化液）</td></tr>
+                <tr><td>导热材料</td><td>复合液态金属3.0，液金直连SoC</td></tr>
+                <tr><td>均热板</td><td>4D冰阶VC</td></tr>
+            </table>
+            <p><em>升级点：水冷系统循环效率提升10%，风扇噪声小于30dB，支持IPX8防水</em></p>
+        </section>
+
+        <section class="card">
+            <h2>三、游戏性能测试数据</h2>
+
+            <h3>3.1 基准跑分</h3>
+            <table>
+                <tr><th>测试软件</th><th>成绩</th></tr>
+                <tr><td>安兔兔V11</td><td><strong style="color:#ff4444;font-size:1.2em;">4416758分</strong></td></tr>
+            </table>
+            <p><strong>安兔兔分项成绩：</strong>CPU 1322336 | GPU 1584178 | MEM 565956 | UX 944288</p>
+
+            <h3>3.2 游戏帧率实测</h3>
+            <div class="frame-rate">
+                <div class="frame-card">
+                    <h4>王者荣耀 120帧</h4>
+                    <div class="frame-stats">
+                        <div class="stat">平均 <span>121fps</span></div>
+                        <div class="stat">1%Low <span>119.7fps</span></div>
+                        <div class="stat">功耗 <span>3.9W</span></div>
+                        <div class="stat">温度 <span>41.7℃/36.2℃</span></div>
+                    </div>
+                </div>
+                <div class="frame-card">
+                    <h4>王者荣耀 144帧</h4>
+                    <div class="frame-stats">
+                        <div class="stat">平均 <span>145.5fps</span></div>
+                        <div class="stat">1%Low <span>141.4fps</span></div>
+                        <div class="stat">功耗 <span>4.5W</span></div>
+                        <div class="stat">温度 <span>42.4℃/38.2℃</span></div>
+                    </div>
+                </div>
+                <div class="frame-card">
+                    <h4>原神 最高画质</h4>
+                    <div class="frame-stats">
+                        <div class="stat">平均 <span>61fps</span></div>
+                        <div class="stat">1%Low <span>60.7fps</span></div>
+                        <div class="stat">功耗 <span>3.9W</span></div>
+                        <div class="stat">温度 <span>39℃/36.6℃</span></div>
+                    </div>
+                </div>
+                <div class="frame-card">
+                    <h4>崩坏·星穹铁道 黄金时刻</h4>
+                    <div class="frame-stats">
+                        <div class="stat">平均 <span>61fps</span></div>
+                        <div class="stat">1%Low <span>59.8fps</span></div>
+                        <div class="stat">功耗 <span>7.3W</span></div>
+                        <div class="stat">温度 <span>48.2℃/46.2℃</span></div>
+                    </div>
+                </div>
+                <div class="frame-card">
+                    <h4>三角洲行动 高清+144帧</h4>
+                    <div class="frame-stats">
+                        <div class="stat">平均 <span>143.5fps</span></div>
+                        <div class="stat">1%Low <span>70.7fps</span></div>
+                        <div class="stat">功耗 <span>4.9W</span></div>
+                        <div class="stat">温度 <span>40.4℃/38.1℃</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>3.3 超分超帧能力</h3>
+            <p><span class="tag">2K+144Hz</span> 超分超帧并发，覆盖 <span class="tag">200+款</span> 热门游戏体验优化</p>
+        </section>
+
+        <section class="card">
+            <h2>四、操控与外设</h2>
+
+            <h3>4.1 触控系统</h3>
+            <table>
+                <tr><th>参数</th><th>规格</th></tr>
+                <tr><td>触控芯片</td><td>新思触控芯片</td></tr>
+                <tr><td>瞬时采样率</td><td>3000Hz</td></tr>
+                <tr><td>多指采样率</td><td>360Hz</td></tr>
+                <tr><td>肩键采样率</td><td>520Hz（独立IC）</td></tr>
+                <tr><td>特色功能</td><td>MagicTouch 4.0算法，湿手触控</td></tr>
+            </table>
+
+            <h3>4.2 实体肩键</h3>
+            <p>独立IC触控双肩键 | 520Hz触控采样率 | RGB灯效支持</p>
+
+            <h3>4.3 音频与震感</h3>
+            <table>
+                <tr><th>组件</th><th>规格</th></tr>
+                <tr><td>扬声器</td><td>1015+1115E双立体扬声器</td></tr>
+                <tr><td>音效认证</td><td>DTS:X ULTRA</td></tr>
+                <tr><td>马达</td><td>X轴超线性马达</td></tr>
+                <tr><td>震感</td><td>4D立体震感</td></tr>
+                <tr><td>麦克风</td><td>3mic</td></tr>
+                <tr><td>耳机接口</td><td>3.5mm耳机孔</td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>五、跨端游戏能力</h2>
+
+            <h3>5.1 PC模拟器</h3>
+            <table>
+                <tr><th>功能</th><th>说明</th></tr>
+                <tr><td>转译引擎</td><td>红魔实验室自研</td></tr>
+                <tr><td>Steam支持</td><td>扫码登录，账号互通，存档互通</td></tr>
+                <tr><td>支持游戏</td><td>哈迪斯、黑神话悟空等3A大作</td></tr>
+            </table>
+
+            <h3>5.2 外设扩展</h3>
+            <p><span class="tag">手柄</span> 化身完整掌机</p>
+            <p><span class="tag">键鼠</span> 化身游戏笔记本</p>
+            <p><span class="tag">显示器</span> 承担游戏主机角色</p>
+            <p><span class="tag">投屏助手</span> 1080P/185Hz、4K/144Hz输出，自动适配画面比例</p>
+        </section>
+
+        <section class="card">
+            <h2>六、游戏合作与赛事认证</h2>
+            <table>
+                <tr><th>赛事</th><th>类型</th></tr>
+                <tr><td>穿越火线-枪战王者 职业联赛</td><td>FPS</td></tr>
+                <tr><td>暗区突围 大师赛</td><td>FPS</td></tr>
+                <tr><td>使命召唤手游 大师杯</td><td>FPS</td></tr>
+                <tr><td>英雄联盟手游 超级联赛</td><td>MOBA</td></tr>
+                <tr><td>QQ飞车手游 S联赛</td><td>竞速</td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>七、系统与AI功能</h2>
+            <p><strong>操作系统：</strong>REDMAGIC OS 11.5</p>
+
+            <h3>红魔姬Mora智能体</h3>
+            <p><span class="tag">AI战术教练</span> 对局策略参考</p>
+            <p><span class="tag">魔姬嘴替</span> 游戏社交快捷表达</p>
+            <p><span class="tag">玩家陪伴</span> 全程陪伴游戏体验</p>
+
+            <h3>游戏魔盒功能</h3>
+            <p>肩键校准（每月校准一次）| 性能监控 | 快速截图 | 弹幕通知</p>
+        </section>
+
+        <section class="card">
+            <h2>八、售价信息</h2>
+            <h3>红魔11S Pro</h3>
+            <table class="price-table">
+                <tr><th>版本</th><th>售价</th></tr>
+                <tr><td>12GB+256GB（暗夜骑士/银翼战神）</td><td>5499元（国补后4999元）</td></tr>
+                <tr><td>12GB+256GB（氘锋透明）</td><td>6199元</td></tr>
+                <tr><td>16GB+512GB（氘锋透明）</td><td>6999元</td></tr>
+                <tr><td>16GB+1TB（氘锋透明）</td><td>7999元</td></tr>
+            </table>
+
+            <h3>红魔11S Pro+</h3>
+            <table class="price-table">
+                <tr><th>版本</th><th>售价</th></tr>
+                <tr><td>12GB+256GB（氘锋透明）</td><td>6199元起</td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>九、数据来源</h2>
+            <div class="source-list">
+                <div class="source-item"><a href="https://www.antutu.com/doc/136802.htm" target="_blank">安兔兔评测</a></div>
+                <div class="source-item"><a href="https://www.sohu.com/a/1024764555_121448738" target="_blank">搜狐科技</a></div>
+                <div class="source-item"><a href="https://mobile.zol.com.cn/1184/11841023.html" target="_blank">中关村在线</a></div>
+                <div class="source-item"><a href="https://zhuanlan.zhihu.com/p/2039780560596379310" target="_blank">知乎评测</a></div>
+                <div class="source-item"><a href="https://www.bilibili.com/video/BV1B5Lb6nEYe" target="_blank">B站 JJ大手哥</a></div>
+                <div class="source-item"><a href="https://www.bilibili.com/video/BV1JzLF66Eqt" target="_blank">B站 小白测评</a></div>
+                <div class="source-item"><a href="https://www.bilibili.com/video/BV1BwWyzAEue" target="_blank">B站 极客湾Geekerwan</a></div>
+                <div class="source-item"><a href="https://m.nubia.com/" target="_blank">红魔官网商城</a></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>报告生成时间：2026-05-23 | 数据采集自官方发布、科技媒体、视频评测</p>
+        </footer>
+    </div>
+</body>
+</html>

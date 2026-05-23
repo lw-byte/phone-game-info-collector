@@ -84,7 +84,13 @@ phone-game-info-collector/
 
 ## 📝 示例数据
 
-已包含 iQOO 15 Ultra 的完整游戏优化信息作为示例：
+### iQOO 15 Ultra
 - 文件：`IQOO15Ultra_GameOptimization.json`
 - 包含：所有采集维度的详细数据
 - 来源：vivo官网、IT之家、什么值得买、爱搞机
+
+### 红魔11S Pro / 11S Pro+
+- 文件：`Redmagic11sPro_GameOptimization.json`
+- 包含：所有采集维度的详细数据
+- 来源：安兔兔、搜狐科技、中关村在线、知乎、B站评测等
+- 特点：全球首发骁龙8至尊版 Gen5 领先版，风水双冷散热系统，PC模拟器Steam互通

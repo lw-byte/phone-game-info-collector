@@ -1,0 +1,335 @@
+{
+  "brand": "红魔",
+  "model": "11S Pro / 11S Pro+",
+  "releaseDate": "2026-05-18",
+  "listingDate": "2026-05-18 18:00",
+  "searchTimeRange": "2026-04-01 至 2026-05-23",
+  "sources": [
+    {
+      "name": "安兔兔评测",
+      "url": "https://www.antutu.com/doc/136802.htm",
+      "type": "科技媒体",
+      "dataTime": "2026-05-18"
+    },
+    {
+      "name": "搜狐科技",
+      "url": "https://www.sohu.com/a/1024764555_121448738",
+      "type": "科技媒体",
+      "dataTime": "2026-05-19"
+    },
+    {
+      "name": "中关村在线",
+      "url": "https://mobile.zol.com.cn/1184/11841023.html",
+      "type": "科技媒体",
+      "dataTime": "2026-05-19"
+    },
+    {
+      "name": "知乎评测",
+      "url": "https://zhuanlan.zhihu.com/p/2039780560596379310",
+      "type": "科技媒体",
+      "dataTime": "2026-05-18"
+    },
+    {
+      "name": "B站 JJ大手哥",
+      "url": "https://www.bilibili.com/video/BV1B5Lb6nEYe",
+      "type": "视频评测",
+      "dataTime": "2026-05-18"
+    },
+    {
+      "name": "B站 小白测评",
+      "url": "https://www.bilibili.com/video/BV1JzLF66Eqt",
+      "type": "视频评测",
+      "dataTime": "2026-05-18"
+    },
+    {
+      "name": "B站 极客湾Geekerwan",
+      "url": "https://www.bilibili.com/video/BV1BwWyzAEue",
+      "type": "视频评测",
+      "dataTime": "2026-05-18"
+    },
+    {
+      "name": "红魔官网",
+      "url": "https://m.nubia.com/",
+      "type": "官方",
+      "dataTime": "2026-05-18"
+    }
+  ],
+  "hardware": {
+    "processor": {
+      "name": "骁龙8至尊版 Gen5 领先版",
+      "process": "3nm",
+      "cpu": "8核，最高主频4.74GHz",
+      "improvement": "精挑细选的高体质版本，相比普通版4.6GHz主频更高，在高温环境下性能更稳定更不容易降频"
+    },
+    "gamingChip": {
+      "name": "红芯R4 自研电竞芯片",
+      "features": [
+        "触控优化",
+        "光效控制",
+        "渲染提速",
+        "超分超帧",
+        "配合GPU Adreno 840独立高速显存进行图形负载渲染优化",
+        "减少访问系统内存次数",
+        "缩短数据路径及降低带宽压力"
+      ]
+    },
+    "memory": {
+      "ram": "12GB/16GB LPDDR5X Ultra",
+      "ramMax": "16GB",
+      "rom": "256GB/512GB/1TB UFS 4.1",
+      "romMax": "1TB"
+    },
+    "display": {
+      "size": "6.85英寸",
+      "type": "悟空屏2.0 真无孔全面屏",
+      "material": "京东方X10屏下发光材料",
+      "resolution": "2688×1216 (1.5K)",
+      "refreshRate": "144Hz",
+      "screenRatio": "95.3%",
+      "blackBezel": "1.25mm",
+      "underDisplayCamera": "第八代屏下技术，1600万屏下前摄",
+      "brightness": {
+        "material": "功耗降低10%，寿命提升30%"
+      },
+      "touch": {
+        "instantaneous": "3000Hz瞬时触控采样率",
+        "multiTouch": "360Hz多指触控采样率",
+        "algorithm": "MagicTouch 4.0",
+        "wetHandSupport": true
+      }
+    },
+    "battery": {
+      "pro": {
+        "capacity": "8000mAh",
+        "wiredCharging": "80W"
+      },
+      "proPlus": {
+        "capacity": "7500mAh",
+        "wiredCharging": "120W",
+        "wirelessCharging": "80W"
+      }
+    }
+  },
+  "gameOptimization": {
+    "gameEngine": {
+      "name": "CUBE擎天游戏引擎3.0",
+      "features": [
+        "帧率AI感知",
+        "精细化性能调度",
+        "稳帧率",
+        "低功耗",
+        "长续航"
+      ]
+    },
+    "performanceBoost": {
+      "antutu": "4416758分",
+      "antutuV11": {
+        "total": "4416758",
+        "cpu": "1322336",
+        "gpu": "1584178",
+        "mem": "565956",
+        "ux": "944288"
+      }
+    },
+    "frameRates": {
+      "honorOfKings_120fps": {
+        "avg": "121fps",
+        "1%Low": "119.7fps",
+        "power": "3.9W",
+        "temp": {
+          "front": "41.7℃",
+          "back": "36.2℃"
+        }
+      },
+      "honorOfKings_144fps": {
+        "avg": "145.5fps",
+        "1%Low": "141.4fps",
+        "power": "4.5W",
+        "temp": {
+          "front": "42.4℃",
+          "back": "38.2℃"
+        }
+      },
+      "genshinImpact": {
+        "avg": "61fps",
+        "1%Low": "60.7fps",
+        "power": "3.9W",
+        "temp": {
+          "front": "39℃",
+          "back": "36.6℃"
+        }
+      },
+      "honkaiStarRail": {
+        "avg": "61fps",
+        "1%Low": "59.8fps",
+        "power": "7.3W",
+        "temp": {
+          "front": "48.2℃",
+          "back": "46.2℃"
+        }
+      },
+      "三角洲行动": {
+        "avg": "143.5fps",
+        "1%Low": "70.7fps",
+        "power": "4.9W",
+        "temp": {
+          "front": "40.4℃",
+          "back": "38.1℃"
+        }
+      }
+    },
+    "superResolution": {
+      "resolution": "2K+144Hz超分超帧并发",
+      "supportedGames": "200+款热门游戏"
+    }
+  },
+  "thermal": {
+    "system": "ICE魔冷12重散热系统",
+    "systemPro": "风水双冷散热架构（风冷+水冷）",
+    "components": [
+      "主动散热风扇驭风4.0（24000r/min，43片超薄飓风扇）",
+      "贯穿式立体风道设计",
+      "脉动水冷引擎（弯流液体流道，AI服务器级氟化液）",
+      "复合液态金属3.0",
+      "4D冰阶VC",
+      "液金直接连接至SoC"
+    ],
+    "improvement": "水冷系统循环效率提升10%",
+    "noise": "风噪小于30dB",
+    "waterproof": "IPX8防水",
+    "temperature": {
+      "stressTest": {
+        "maxTemp": "50.1℃",
+        "withCooling": "37.3℃（开启散热8分钟后）"
+      }
+    }
+  },
+  "network": {
+    "wifi": "Wi-Fi 7",
+    "system": "红魔网络加速系统"
+  },
+  "touchControl": {
+    "shoulderKeys": {
+      "type": "独立IC触控双肩键",
+      "samplingRate": "520Hz",
+      "rgb": true
+    },
+    "fingerprint": "3D超声波指纹"
+  },
+  "audioVisual": {
+    "speakers": "1015+1115E双立体扬声器",
+    "audioCertification": "DTS:X ULTRA认证",
+    "haptics": {
+      "motor": "X轴超线性马达",
+      "vibration": "4D立体震感"
+    },
+    "microphone": "3mic",
+    "headphone": "3.5mm耳机孔"
+  },
+  "gameFeatures": {
+    "monsterMode": {
+      "name": "觉醒模式",
+      "description": "游戏性能模式"
+    },
+    "gameBox": {
+      "name": "游戏魔盒",
+      "features": [
+        "肩键校准",
+        "性能监控",
+        "快速截图",
+        "弹幕通知"
+      ]
+    },
+    "aiAssistant": {
+      "name": "红魔姬Mora智能体",
+      "features": [
+        "AI战术教练",
+        "魔姬嘴替",
+        "游戏社交辅助"
+      ]
+    },
+    "screenCast": {
+      "name": "红魔投屏助手",
+      "modes": [
+        "1080P/185Hz",
+        "4K/144Hz"
+      ],
+      "features": [
+        "自动适配画面比例",
+        "减少画面黑边"
+      ]
+    }
+  },
+  "crossPlatform": {
+    "pcSimulator": {
+      "name": "红魔实验室自研转译引擎",
+      "steamSupport": true,
+      "features": [
+        "Steam账号扫码登录",
+        "云端存档互通",
+        "账号互通",
+        "存档互通"
+      ]
+    },
+    "peripherals": {
+      "controller": "支持外接手柄",
+      "keyboardMouse": "支持连接键鼠",
+      "display": "支持投屏显示器",
+      "dongle": "红魔PC掌机版内置Steam串流服务"
+    }
+  },
+  "gameCooperation": [
+    {
+      "name": "穿越火线-枪战王者",
+      "type": "职业联赛指定用机"
+    },
+    {
+      "name": "暗区突围",
+      "type": "大师赛指定用机"
+    },
+    {
+      "name": "使命召唤手游",
+      "type": "大师杯指定用机"
+    },
+    {
+      "name": "英雄联盟手游",
+      "type": "超级联赛指定用机"
+    },
+    {
+      "name": "QQ飞车手游",
+      "type": "S联赛指定用机"
+    }
+  ],
+  "summary": {
+    "positioning": "专业电竞游戏手机，面向高阶玩家",
+    "target": "追求极致游戏性能、手游/3A大作/掌机形态、桌面投屏综合体验的玩家",
+    "highlights": [
+      "全球首发骁龙8至尊版 Gen5 领先版（4.74GHz）",
+      "红芯R4自研电竞芯片 + CUBE擎天游戏引擎3.0",
+      "行业唯一风水双冷散热系统（ICE魔冷12重散热）",
+      "悟空屏2.0真全面屏（1.5K 144Hz，屏下前摄）",
+      "3000Hz瞬时触控采样率 + 520Hz肩键",
+      "PC模拟器支持Steam账号存档互通",
+      "红魔11S Pro+：7500mAh + 120W快充 + 80W无线充",
+      "红魔11S Pro：8000mAh + 80W快充",
+      "REDMAGIC OS 11.5 + 红魔姬Mora AI助手"
+    ],
+    "price": {
+      "redmagic11sPro": {
+        "暗夜骑士/银翼战神": {
+          "12GB+256GB": "5499元（国补后4999元）"
+        },
+        "氘锋透明暗夜/银翼战神": {
+          "12GB+256GB": "6199元",
+          "16GB+512GB": "6999元",
+          "16GB+1TB": "7999元"
+        }
+      },
+      "redmagic11sProPlus": {
+        "氘锋透明暗夜/银翼战神": {
+          "12GB+256GB": "6199元起"
+        }
+      }
+    }
+  }
+}
